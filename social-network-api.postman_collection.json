@@ -1,0 +1,54 @@
+{
+	"info": {
+		"_postman_id": "71096bfe-a0ca-4a80-b5ee-d36b013ec69b",
+		"name": "social-network-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "9293078"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/walls/like/1/2",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/walls/like/1/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"walls",
+						"like",
+						"1",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/walls/unlike/2/1",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/walls/unlike/2/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"walls",
+						"unlike",
+						"2",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
